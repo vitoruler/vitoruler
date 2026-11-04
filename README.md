@@ -20,8 +20,8 @@ para apoiar decisões e melhorar processos.
 Atuo com desenvolvimento de soluções de Business Intelligence,
 consultas SQL e integração de dados.
 
-Tenho experiência com SQL Server, ERP Protheus
-e construção de dashboards no Movtech BI.
+Tenho experiência com SQL Server, ERP Protheus,
+construção e manipulação de dados para geração de dashboards no Movtech BI.
 
 Meu foco é transformar dados complexos em
 indicadores claros e úteis para o negócio.
